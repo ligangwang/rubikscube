@@ -95,7 +95,7 @@ const holes = (s: string) => (s.match(/\{\d+\}/g) ?? []).sort().join();
 test("every language pack has the Chinese pack's keys and placeholders", () => {
   const keys = Object.keys(zh).sort();
   assert.deepEqual(Object.keys(PACKS).sort(), [
-    "de", "es", "fil", "fr", "hi", "id", "ja", "ko", "ms", "pt-BR", "th", "vi", "zh-CN", "zh-TW",
+    "ar", "de", "es", "fil", "fr", "hi", "id", "ja", "ko", "ms", "pt-BR", "th", "ur-PK", "vi", "zh-CN", "zh-TW",
   ]);
   for (const [lang, pack] of Object.entries(PACKS)) {
     assert.deepEqual(Object.keys(pack).sort(), keys, lang);

@@ -688,6 +688,7 @@ export function RubiksGame({
               {t("Moves")}
               <span className="rc-row">
                 <input
+                  dir="ltr"
                   value={notation}
                   placeholder="R U R' U'"
                   spellCheck={false}
@@ -737,7 +738,7 @@ export function RubiksGame({
                 }
               >
                 <span>{t(STAGE_NAMES[st.id])}</span>
-                <small>
+                <small dir={i === stageAt.stage ? "ltr" : undefined}>
                   {i === stageAt.stage
                     ? st.moves.map((m, j) => (
                         <b key={j} className={j === stageAt.move ? "on" : ""}>
