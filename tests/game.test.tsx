@@ -209,7 +209,15 @@ test("speaks every language, and English for one it doesn't know", () => {
     id: "Kembalikan acakan 1 langkah",
     ja: "1 手のスクランブルを戻そう",
     ko: "1번 섞은 큐브를 되돌려요",
-    fr: "Undo a 1-move scramble",
+    "zh-TW": "還原打亂 1 步的魔術方塊",
+    th: "แก้รูบิคที่สลับ 1 ท่า",
+    ms: "Pulihkan kacauan 1 gerakan",
+    fil: "Ibalik ang scramble na 1 galaw",
+    hi: "1 चाल का स्क्रैम्बल सुलझाएँ",
+    vi: "Giải khối bị xáo 1 bước",
+    de: "Mach 1 verdrehten Zug rückgängig",
+    fr: "Défais un mélange de 1 mouvement",
+    it: "Undo a 1-move scramble",
   };
   for (const [locale, heading] of Object.entries(headings)) {
     fakeSdk(false, locale);

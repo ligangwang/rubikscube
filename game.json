@@ -1,6 +1,6 @@
 {
   "id": "rubikscube",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "title": {
     "en": "Rubik's Cube",
     "zh": "魔方",
@@ -8,7 +8,15 @@
     "pt-BR": "Cubo Mágico",
     "id": "Kubus Rubik",
     "ja": "ルービックキューブ",
-    "ko": "루빅스 큐브"
+    "ko": "루빅스 큐브",
+    "zh-TW": "魔術方塊",
+    "th": "ลูกบาศก์รูบิค",
+    "ms": "Kiub Rubik",
+    "fil": "Rubik's Cube",
+    "hi": "रूबिक्स क्यूब",
+    "vi": "Khối Rubik",
+    "de": "Zauberwürfel",
+    "fr": "Rubik's Cube"
   },
   "description": {
     "en": "A 3D Rubik's Cube: climb 15 levels from a one-move scramble to a full one, solve the daily cube, and watch a layer-by-layer solver teach the beginner's method. Unfolds into a flat net too.",
@@ -17,9 +25,17 @@
     "pt-BR": "Um Cubo Mágico em 3D: passe por 15 níveis, de um embaralhamento de um só movimento até um completo, resolva o cubo do dia e veja um solucionador camada por camada ensinar o método para iniciantes. Ele também se abre em uma planificação.",
     "id": "Kubus Rubik 3D: naiki 15 level, dari acakan satu langkah sampai acak penuh, selesaikan kubus harian, dan lihat pemecah lapis demi lapis mengajarkan metode pemula. Kubusnya juga bisa dibuka jadi jaring datar.",
     "ja": "3Dのルービックキューブ。1手のスクランブルからフルスクランブルまで15レベルに挑戦し、デイリーキューブを解いて、ソルバーが層ごとに初心者向けの解き方を教えてくれるのを見よう。平らな展開図にもひらけます。",
-    "ko": "3D 루빅스 큐브: 한 번 섞은 큐브부터 완전히 섞은 큐브까지 15개 레벨에 도전하고, 데일리 큐브를 풀고, 자동 풀이가 층별로 초보자 풀이법을 알려 주는 걸 지켜봐요. 평평한 전개도로 펼칠 수도 있어요."
+    "ko": "3D 루빅스 큐브: 한 번 섞은 큐브부터 완전히 섞은 큐브까지 15개 레벨에 도전하고, 데일리 큐브를 풀고, 자동 풀이가 층별로 초보자 풀이법을 알려 주는 걸 지켜봐요. 평평한 전개도로 펼칠 수도 있어요.",
+    "zh-TW": "3D 魔術方塊：從打亂一步到完全打亂，闖過 15 關；挑戰每日方塊；看分層解法一步步示範新手公式。還能展開成平面圖。",
+    "th": "ลูกบาศก์รูบิคแบบ 3D: ผ่าน 15 เลเวลตั้งแต่สลับ 1 ท่าจนถึงสลับทั้งลูก แก้รูบิครายวัน และดูตัวแก้สอนวิธีแก้ทีละชั้นสำหรับมือใหม่ แถมยังคลี่ออกเป็นแผ่นแบนได้ด้วย",
+    "ms": "Kiub Rubik 3D: daki 15 tahap, daripada kacauan satu gerakan hingga kacauan penuh, selesaikan kiub harian dan lihat penyelesai lapisan demi lapisan mengajar kaedah pemula. Kiub ini juga boleh dibuka menjadi bentangan rata.",
+    "fil": "Isang 3D na Rubik's Cube: umakyat sa 15 level mula sa scramble na isang galaw hanggang sa buong scramble, i-solve ang cube ng araw, at panoorin ang solver na magturo ng paraang layer by layer para sa baguhan. Nabubuklat din ito bilang patag na net.",
+    "hi": "3D रूबिक्स क्यूब: 1 चाल के स्क्रैम्बल से लेकर पूरे स्क्रैम्बल तक 15 लेवल पार करें, रोज़ का क्यूब हल करें, और देखें कि सॉल्वर परत-दर-परत शुरुआती तरीका कैसे सिखाता है। यह खुलकर सपाट जाल भी बन जाता है।",
+    "vi": "Khối Rubik 3D: vượt qua 15 cấp, từ xáo 1 bước đến xáo trộn hoàn toàn, giải khối Rubik hằng ngày và xem trình giải dạy phương pháp cho người mới theo từng tầng. Khối còn mở ra được thành hình trải phẳng.",
+    "de": "Ein 3D-Zauberwürfel: Schaff 15 Level, von einem Zug Verdrehung bis komplett verdreht, löse den Tageswürfel und schau zu, wie ein Löser dir Ebene für Ebene die Anfängermethode zeigt. Er lässt sich auch flach aufklappen.",
+    "fr": "Un Rubik's Cube en 3D : grimpe 15 niveaux, d'un mélange d'un seul mouvement jusqu'à un mélange complet, résous le cube du jour et regarde un solveur couche par couche t'apprendre la méthode débutant. Il se déplie aussi à plat."
   },
-  "languages": ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko"],
+  "languages": ["en", "zh-CN", "es", "pt-BR", "id", "ja", "ko", "zh-TW", "th", "ms", "fil", "hi", "vi", "de", "fr"],
   "entry": "index.html",
   "cover": "cover.jpg",
   "badges": [
