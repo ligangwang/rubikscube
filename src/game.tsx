@@ -644,7 +644,7 @@ export function RubiksGame({
           <p className="rc-hint">
             {/* The move goes where the language puts it. */}
             {t("Try {0}").split("{0}")[0]}
-            <b>{hint}</b>
+            <b dir="ltr">{hint}</b>
             {t("Try {0}").split("{0}")[1]}
           </p>
         )}
@@ -703,6 +703,7 @@ export function RubiksGame({
             <label>
               {t("Position (Singmaster notation)")}
               <textarea
+                dir="ltr"
                 rows={3}
                 value={position}
                 spellCheck={false}
@@ -757,7 +758,7 @@ export function RubiksGame({
       )}
 
       <footer className="rc-pad" aria-label={t("Turns")}>
-        <div className="rc-moves">
+        <div className="rc-moves" dir="ltr">
           {["", "'"].map((suffix) => (
             <div className="rc-move-row" key={suffix}>
               {ORDER.map((f) => {
@@ -781,7 +782,7 @@ export function RubiksGame({
           onClick={undo}
           disabled={!canTurn || !undoStack.current.length}
         >
-          ↶ {t("Undo")}
+          <span className="rc-undo-icon" aria-hidden="true">↶</span> {t("Undo")}
         </button>
         <p className="rc-keys">
           {t("Drag a face to turn it, drag the background to look around. Keys: U D L R F B, Shift for counterclockwise, Ctrl+Z to undo.")}
