@@ -9,7 +9,7 @@ if (!uploadKey) {
 }
 
 const manifestUrl = new URL('../game.json', import.meta.url);
-const { id, version, category } = JSON.parse(await readFile(manifestUrl, 'utf8'));
+const { id, version } = JSON.parse(await readFile(manifestUrl, 'utf8'));
 const archive = new URL(`../release/${id}-${version}.zip`, import.meta.url);
 
 async function post(path, key, body, contentType = 'application/json') {
@@ -77,11 +77,6 @@ async function publish() {
     throw new Error(`dingn did not confirm that ${id} ${version} is live.`);
   }
   console.log(`Published ${id} ${version} at ${site}/play/${id}/`);
-  if (result.game.status === 'listed' && result.game.category === category) {
-    console.log(`Listed under ${category} at ${site}/${category}/`);
-  } else {
-    console.log(`::warning::dingn did not confirm a ${category} catalog listing for ${id}.`);
-  }
 }
 
 try {
