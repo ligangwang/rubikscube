@@ -61,22 +61,24 @@ To play it inside dingn while developing, open the
 2. Merge it to `master`. The **Build and publish** Action tests the game,
    builds `release/rubikscube-<version>.zip` and uploads it to dingn with the
    `DINGN_UPLOAD_KEY` secret.
-3. The new version waits in dingn's review queue and goes live once it is
-   approved.
+3. The same Action approves the upload with the `DINGN_REVIEW_KEY` secret.
+   Without that secret, the release stays in the review queue.
 
-A merge that doesn't raise the version builds and tests but uploads nothing.
+Rerunning the workflow can complete approval for an upload still awaiting review.
 Every run also keeps the zip as a workflow artifact.
 
 To upload by hand instead: `npm run pack`, then upload the zip on
 <https://dingn.com/developers/games/>, or run
 `DINGN_UPLOAD_KEY=... npm run upload`.
 
-### The upload key
+### Release keys
 
 Create a key on <https://dingn.com/developers/games/> (signed in as the
 account that owns the game), then add it to this repository under
 **Settings → Secrets and variables → Actions** as `DINGN_UPLOAD_KEY`. dingn
-shows the key once; if it is lost, revoke it and create another.
+shows the key once. If it is lost, revoke it and create another.
+
+Add the dingn review key as `DINGN_REVIEW_KEY` in the same Actions secrets settings.
 
 ## The dingn SDK
 
