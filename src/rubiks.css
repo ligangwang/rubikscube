@@ -184,7 +184,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  text-align: left;
+  text-align: start;
   background: #1d2232;
   border: 1px solid #2f364b;
   color: #eef0f6;
